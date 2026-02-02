@@ -4,6 +4,8 @@ samples of dashboard :-
 <img width="1123" height="694" alt="Screenshot 2026-02-02 233722" src="https://github.com/user-attachments/assets/724610ca-2baf-4758-ab4d-bfc19f6c209d" />
 <img width="1130" height="698" alt="Screenshot 2026-02-02 233713" src="https://github.com/user-attachments/assets/9c6e0562-5882-4ba8-a4ba-11691cf09158" />
 <img width="1130" height="696" alt="Screenshot 2026-02-02 233659" src="https://github.com/user-attachments/assets/ebeeb80b-49db-40ec-84af-6d2aa4f0a58e" />
+<img width="428" height="482" alt="image" src="https://github.com/user-attachments/assets/9ad5f4e0-eead-4013-b396-aca932c91a82" />
+
 
 
 🚗 Car Sales Dashboard –
